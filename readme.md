@@ -14,6 +14,7 @@ Works with your favorite agentic tools:
 - [VS Code](https://code.visualstudio.com/) + [GitHub Copilot](https://github.com/features/copilot)
 - [Cline](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)
 - [Roo Code](https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## 👩🏽‍💻 Who it's for
 
